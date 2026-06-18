@@ -1,0 +1,166 @@
+.orders-page {
+  padding: 40px 0 60px;
+}
+
+.orders-page h1 {
+  font-size: 2rem;
+  margin-bottom: 32px;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-card {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  padding: 24px;
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--transition-fast);
+}
+.order-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.order-id {
+  font-family: var(--font-headings);
+  font-weight: 700;
+  font-size: 1rem;
+  margin-right: 12px;
+}
+
+.order-date {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.order-status-badge {
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.order-items-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.preview-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.preview-img {
+  border-radius: var(--radius-sm);
+  font-size: 0;
+  flex-direction: column;
+}
+
+.preview-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.preview-name {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.preview-meta {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.more-items {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  padding: 4px 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+}
+
+.order-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--color-border);
+  padding-top: 14px;
+}
+
+.order-total {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.order-total strong {
+  color: var(--color-accent);
+}
+
+.order-detail-btn {
+  padding: 8px 20px;
+  font-size: 0.88rem;
+}
+
+.orders-empty {
+  text-align: center;
+  padding: 80px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.orders-empty span {
+  font-size: 4rem;
+}
+
+.orders-empty h2 {
+  font-size: 1.6rem;
+}
+
+.orders-empty p {
+  color: var(--color-text-muted);
+}
+
+.orders-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 50vh;
+  gap: 16px;
+  color: var(--color-text-muted);
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.orders-error {
+  color: var(--color-danger);
+  padding: 40px 0;
+}

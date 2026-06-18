@@ -1,0 +1,217 @@
+.admin-orders {
+  padding: 40px 0 60px;
+}
+
+.admin-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.admin-page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.admin-page-header h1 {
+  font-size: 1.8rem;
+  margin-bottom: 4px;
+}
+
+.admin-subtitle {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.orders-count-badge {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.admin-alert {
+  padding: 12px 16px;
+  border-radius: var(--radius-md);
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
+.admin-alert.error { background: #fff5f5; color: var(--color-danger); border: 1px solid var(--color-danger); }
+.admin-alert.success { background: #e8fdf5; color: #1a9b6c; border: 1px solid #a3e6cd; }
+
+/* Order cards */
+.orders-admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.order-admin-card {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition: box-shadow var(--transition-fast);
+}
+.order-admin-card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.order-admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 24px;
+  cursor: pointer;
+  gap: 12px;
+}
+
+.order-admin-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.mono-id {
+  font-family: monospace;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  padding: 3px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.order-admin-user {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.order-admin-date {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+}
+
+.order-admin-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.order-amount {
+  font-size: 1rem;
+  white-space: nowrap;
+  color: var(--color-accent);
+}
+
+.status-select {
+  padding: 7px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: var(--color-bg);
+  cursor: pointer;
+  outline: none;
+  transition: border-color var(--transition-fast);
+}
+.status-select:focus {
+  border-color: var(--color-accent);
+}
+.status-select:disabled {
+  opacity: 0.6;
+}
+
+.expand-icon {
+  color: var(--color-text-muted);
+  font-size: 0.75rem;
+}
+
+/* Expanded body */
+.order-admin-body {
+  padding: 0 24px 20px;
+  border-top: 1px solid var(--color-border);
+  animation: fadeIn 0.2s ease forwards;
+}
+
+.order-items-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 0 12px;
+}
+
+.order-item-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 0.88rem;
+}
+
+.item-name-admin {
+  flex: 1;
+  font-weight: 600;
+}
+
+.item-size-admin {
+  color: var(--color-text-muted);
+}
+
+.item-price-admin {
+  font-weight: 700;
+  color: var(--color-accent);
+  min-width: 80px;
+  text-align: right;
+}
+
+.shipping-info-admin {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  padding: 10px 0 8px;
+  border-top: 1px solid var(--color-border);
+}
+
+.payment-info-admin {
+  margin-top: 8px;
+}
+
+.paid-chip, .unpaid-chip {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.paid-chip { background: #e8fdf5; color: #1a9b6c; }
+.unpaid-chip { background: #fff9e6; color: #c07d00; }
+
+.empty-table {
+  text-align: center;
+  padding: 60px;
+  color: var(--color-text-muted);
+}
+
+.admin-loading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
